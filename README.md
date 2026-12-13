@@ -12,6 +12,18 @@
 
 Dart Tally scores darts matches and practice: 501 and other games, a computer opponent, checkout suggestions, a voice caller, training circuits, leagues and knockouts, with averages and records. Everything stays on the phone. No internet permission.
 
+### Scoring
+
+- **Matches:** 501 and more, legs and sets, with corrections.
+- **Computer opponent:** Choose its level and throwing speed.
+- **Caller:** Scores read out by recordings or your phone's voice.
+
+### Practice and stats
+
+- **Checkout calculator:** Suggestions for every finish.
+- **Training circuits:** Built-in and custom drills.
+- **Competitions:** Leagues, knockouts and double elimination.
+
 ## Download the Dart Tally APK
 
 - **Official download:** [torusapps.com/darttally](https://torusapps.com/darttally/), with the app's screens, release notes and privacy X-ray.
